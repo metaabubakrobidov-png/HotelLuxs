@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HOTELLUX — Premium mehmonxona. Hashamatli xonalarni onlayn bron qiling.">
+  <title>HOTELLUX | Premium Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">HOTEL<span>LUX</span><small>PREMIUM EXPERIENCE</small></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="home">Bosh sahifa</a>
+        <a href="#rooms" data-i18n="rooms">Xonalar</a>
+        <a href="#services" data-i18n="services">Xizmatlar</a>
+        <a href="#gallery" data-i18n="gallery">Galereya</a>
+        <a href="#about" data-i18n="about">Biz haqimizda</a>
+        <a href="#contact" data-i18n="contact">Aloqa</a>
+      </div>
+
+      <div class="nav-actions">
+        <select id="languageSelect" aria-label="Til">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+        <button class="theme-btn" id="themeToggle" aria-label="Rang rejimi">☾</button>
+        <button class="btn btn-gold nav-book" data-booking data-i18n="bookNow">Bron qilish</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">✦ WELCOME TO HOTELLUX ✦</span>
+        <h1 data-i18n="heroTitle">Hashamat va qulaylik<br><span>bir manzilda.</span></h1>
+        <p data-i18n="heroText">Unutilmas dam olish, ajoyib xizmat va betakror muhit sizni kutmoqda.</p>
+        <div class="hero-buttons">
+          <a href="#rooms" class="btn btn-gold" data-i18n="explore">Xonalarni ko‘rish</a>
+          <a href="#about" class="btn btn-outline" data-i18n="discover">Biz haqimizda</a>
+        </div>
+        <div class="hero-rating">★★★★★ <span>5.0 / Premium Experience</span></div>
+      </div>
+
+      <!-- BOOKING SEARCH -->
+      <div class="booking-search container">
+        <div class="search-field">
+          <label data-i18n="checkin">KELISH SANASI</label>
+          <input type="date" id="searchCheckin">
+        </div>
+        <div class="search-field">
+          <label data-i18n="checkout">KETISH SANASI</label>
+          <input type="date" id="searchCheckout">
+        </div>
+        <div class="search-field">
+          <label data-i18n="guests">MEHMONLAR</label>
+          <select id="searchGuests">
+            <option value="1">1 mehmon</option>
+            <option value="2" selected>2 mehmon</option>
+            <option value="3">3 mehmon</option>
+            <option value="4">4 mehmon</option>
+            <option value="5">5 mehmon</option>
+            <option value="6">6 mehmon</option>
+          </select>
+        </div>
+        <button class="btn btn-gold search-btn" id="searchRooms" data-i18n="search">Qidirish →</button>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section container" id="about">
+      <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1000" alt="Luxury hotel room">
+        <div class="image-label">HOTELLUX <span>★★★★★</span></div>
+      </div>
+      <div class="intro-text">
+        <span class="eyebrow">ABOUT OUR HOTEL</span>
+        <h2 data-i18n="introTitle">Oddiy dam olish emas,<br><span>haqiqiy taassurot.</span></h2>
+        <p data-i18n="introText">HOTELLUX — zamonaviy qulaylik, nafis dizayn va yuqori darajadagi xizmat uyg‘unlashgan maskan. Har bir mehmonimiz uchun unutilmas tajriba yaratamiz.</p>
+        <div class="intro-stats">
+          <div><strong>10+</strong><span>Yillik tajriba</span></div>
+          <div><strong>50+</strong><span>Hashamatli xona</span></div>
+          <div><strong>98%</strong><span>Mamnun mehmonlar</span></div>
+        </div>
+        <a href="#services" class="text-link" data-i18n="learnMore">Batafsil ma'lumot →</a>
+      </div>
+    </section>
+
+    <!-- ROOMS -->
+    <section class="rooms-section section" id="rooms">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">OUR ACCOMMODATION</span>
+          <h2 data-i18n="roomsTitle">Bizning <span>xonalarimiz</span></h2>
+          <p data-i18n="roomsText">Siz uchun eng yaxshi qulaylik va hashamat.</p>
+        </div>
+
+        <div class="room-toolbar">
+          <div class="filters" id="roomFilters">
+            <button class="filter-btn active" data-filter="all">Barchasi</button>
+            <button class="filter-btn" data-filter="standard">Standard</button>
+            <button class="filter-btn" data-filter="deluxe">Deluxe</button>
+            <button class="filter-btn" data-filter="suite">Suite</button>
+            <button class="filter-btn" data-filter="presidential">Presidential</button>
+          </div>
+          <select id="sortRooms" class="sort-select">
+            <option value="default">Saralash</option>
+            <option value="low">Arzonidan</option>
+            <option value="high">Qimmatidan</option>
+          </select>
+        </div>
+
+        <div class="rooms-grid" id="roomsGrid"></div>
+        <p class="empty-state hidden" id="emptyRooms">Bu kategoriyada hozircha xona topilmadi.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services-section section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">OUR FACILITIES</span>
+          <h2 data-i18n="servicesTitle">Maxsus <span>xizmatlarimiz</span></h2>
+          <p data-i18n="servicesText">Har bir lahzangizni yanada yoqimli qilamiz.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">♨</div>
+            <h3>SPA & Wellness</h3>
+            <p>Dam olish va tanani tiklash uchun maxsus SPA xizmatlari.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🏊</div>
+            <h3>Swimming Pool</h3>
+            <p>Toza va zamonaviy basseynda maroqli hordiq.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🍽</div>
+            <h3>Restaurant</h3>
+            <p>Mahalliy va xalqaro taomlar, yuqori sifatli xizmat.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🏋</div>
+            <h3>Fitness Center</h3>
+            <p>Zamonaviy trenajyorlar bilan sport mashg‘ulotlari.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🚘</div>
+            <h3>Airport Transfer</h3>
+            <p>Aeroportdan mehmonxonagacha qulay transfer.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">📶</div>
+            <h3>Free Wi-Fi</h3>
+            <p>Mehmonxonaning barcha hududlarida internet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO -->
+    <section class="promo-section">
+      <div class="container promo-content">
+        <span class="eyebrow">SPECIAL EXPERIENCE</span>
+        <h2>Luxury is not a place.<br><span>It's an experience.</span></h2>
+        <p>O‘zingizga unutilmas dam olishni sovg‘a qiling.</p>
+        <button class="btn btn-gold" data-booking>Hoziroq bron qilish →</button>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section container" id="gallery">
+      <div class="section-heading">
+        <span class="eyebrow">OUR GALLERY</span>
+        <h2>Bizning <span>galereyamiz</span></h2>
+        <p>HOTELLUX muhitidan lavhalar.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900" alt="Hotel exterior">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900" alt="Hotel pool">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Hotel room">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Restaurant">
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900" alt="Hotel resort">
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-section section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">GUEST EXPERIENCES</span>
+          <h2>Mehmonlarimiz <span>fikrlari</span></h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Juda ajoyib mehmonxona. Xonalar toza, xodimlar juda xushmuomala.”</p>
+            <strong>Azizbek M.</strong><small>Mehmon</small>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Dizayn, xizmat va qulaylik juda yuqori darajada. Yana kelaman!”</p>
+            <strong>Madina K.</strong><small>Mehmon</small>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Oilaviy dam olish uchun juda yaxshi joy. Hammasi a'lo darajada.”</p>
+            <strong>Jasur R.</strong><small>Mehmon</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section container" id="contact">
+      <div>
+        <span class="eyebrow">CONTACT US</span>
+        <h2>Biz bilan <span>bog‘laning</span></h2>
+        <p>Savollaringiz bormi? Biz sizga yordam berishga tayyormiz.</p>
+        <div class="contact-details">
+          <p>📍 Toshkent shahri, O‘zbekiston</p>
+          <p>📞 +998 90 123 45 67</p>
+          <p>✉ info@hotellux.uz</p>
+          <p>🕒 24/7 xizmat</p>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="contactName" placeholder="Ismingiz" required>
+        <input type="email" id="contactEmail" placeholder="Email manzilingiz" required>
+        <textarea id="contactMessage" placeholder="Xabaringiz..." rows="5" required></textarea>
+        <button class="btn btn-gold" type="submit">Xabar yuborish →</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">HOTEL<span>LUX</span><small>PREMIUM EXPERIENCE</small></a>
+      <p>© 2026 HOTELLUX. Barcha huquqlar himoyalangan.</p>
+      <a href="#home" class="back-top">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <!-- ROOM DETAILS / BOOKING MODAL -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-content">
+      <button class="modal-close" data-close aria-label="Yopish">×</button>
+      <div id="modalRoomInfo"></div>
+      <h2 id="modalTitle">Xonani bron qilish</h2>
+      <form id="bookingForm">
+        <input type="hidden" id="bookingRoomId">
+        <label>To‘liq ismingiz</label>
+        <input type="text" id="guestName" placeholder="Ism familiya" required>
+        <label>Telefon raqamingiz</label>
+        <input type="tel" id="guestPhone" placeholder="+998 90 123 45 67" required>
+        <div class="form-row">
+          <div><label>Kelish sanasi</label><input type="date" id="bookingCheckin" required></div>
+          <div><label>Ketish sanasi</label><input type="date" id="bookingCheckout" required></div>
+        </div>
+        <label>Mehmonlar soni</label>
+        <select id="bookingGuests">
+          <option value="1">1 mehmon</option>
+          <option value="2" selected>2 mehmon</option>
+          <option value="3">3 mehmon</option>
+          <option value="4">4 mehmon</option>
+          <option value="5">5 mehmon</option>
+          <option value="6">6 mehmon</option>
+        </select>
+        <div class="booking-total">
+          <span>Umumiy narx:</span>
+          <strong id="bookingTotal">0 so‘m</strong>
+        </div>
+        <button class="btn btn-gold full-btn" type="submit">Bronni tasdiqlash</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- HISTORY BUTTON -->
+  <button class="history-fab" id="historyToggle" title="Bronlar tarixi">▤</button>
+
+  <aside class="history-panel" id="historyPanel">
+    <div class="history-header">
+      <h3>Bronlar tarixi</h3>
+      <button id="closeHistory">×</button>
+    </div>
+    <div id="historyList" class="history-list"></div>
+    <button class="clear-history" id="clearHistory">Tarixni tozalash</button>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
